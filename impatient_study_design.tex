@@ -1,0 +1,208 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\setlist{nosep,leftmargin=*}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{Impatient Robot User Study: Study Design}
+\author{COMP70101 Human-Robot Interaction, Final Project}
+\date{6 November 2026}
+
+\begin{document}
+\maketitle
+
+\section{Overview}
+\textbf{Research question.} When a robot that is waiting for your answer shows impatience, do people answer faster and make more mistakes, even when there is no time limit?
+
+\textbf{Motivation.} Robots are increasingly given lively idle animations to seem ``alive''. Some of these, such as tapping or glancing away, resemble human impatience. An onlooker's impatience creates time pressure, and under time pressure people trade accuracy for speed. If robots trigger the same reaction, the design of idle animations could quietly push users into errors. We call this \emph{accidental pressure}.
+
+\textbf{Novelty.} Web searches on 6 November 2026 found no experiment on robot impatience cues and human speed or accuracy. The closest work is a robot jumping a queue (\href{https://dl.acm.org/doi/10.1145/3613904.3642082}{CHI 2024}), which concerns politeness and power, and work on how robot gaze changes the perceived delay of the robot's own responses (\href{https://fhnw.ch/plattformen/robo-lab/2019/12/11/paper-published-on-investigating-the-effects-of-gaze-behavior-on-the-perceived-delay-of-a-robots-response}{FHNW 2019}). This was a fast search, not a systematic review.
+
+\textbf{Brief fit.} Option 2.1 (user-centred research question): three within-subjects conditions on Reachy Mini, with about 20 participants. The study avoids the brief's example questions and the lecture's practice exercise on robots and cheating.
+
+\section{Hypotheses}
+\begin{itemize}
+  \item \textbf{H1 (speed):} answers are faster on Impatient questions than on Calm questions.
+  \item \textbf{H2 (accuracy):} accuracy is lower on Impatient questions, and the tempting wrong answer is chosen more often.
+  \item \textbf{H3 (judgement vs distraction):} the H1 and H2 effects are larger for Impatient than for Busy, which has the same movement aimed away from the participant.
+  \item \textbf{H4 (perception):} participants who notice the impatience rate the robot as less warm and the task as more stressful.
+\end{itemize}
+The null hypothesis for each is no difference between conditions.
+
+\section{Study Design}
+The study is within-subjects, with one independent variable: the robot's waiting behaviour. It has three levels, which change randomly from question to question (Table~\ref{tab:conditions}).
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{@{}lYl@{}}
+\toprule
+\textbf{Condition} & \textbf{What Reachy does while the question is on screen} & \textbf{Aimed at participant} \\
+\midrule
+Calm & Slow breathing ($2^\circ$ head pitch), gentle antenna sway & Yes \\
+Impatient & From 2\,s: antenna flick every 1.5\,s, $\pm8^\circ$ side-to-side head tilts, 1\,s glance toward the door every 4\,s & Yes \\
+Busy & From 2\,s: base turns $70^\circ$ away, then the same movements as Impatient on that side & No \\
+\bottomrule
+\end{tabularx}
+\caption{The three levels of the independent variable.}
+\label{tab:conditions}
+\end{table}
+
+\textbf{Counterbalancing.}
+\begin{itemize}
+  \item There are 36 questions, 12 per condition: 4 of each question type per condition.
+  \item Each question is assigned to every condition for one third of participants, using three lists (A/B/C) chosen by participant number, so question difficulty cannot differ between conditions.
+  \item Question order is shuffled per participant, with at most 3 questions of the same condition in a row. Answer options are also shuffled per participant.
+  \item Between questions Reachy returns to a neutral pose for 1\,s, so one condition does not carry over into the next question.
+\end{itemize}
+
+\textbf{Participants.} About 20 adults, recruited beyond Imperial students (friends, family, staff) for a mix of ages and gender balance. Subject variables recorded: age, gender, native English speaker, and prior robot experience.
+
+\textbf{Power.} With 20 participants and paired comparisons, the study has 80\% power ($\alpha = .05$, two-tailed) to detect an effect of $d_z \approx 0.66$. The per-question models use all of the roughly 720 answers, which adds sensitivity. A between-subjects design with three groups of about seven would detect only very large effects, which is why this design is within-subjects.
+
+\section{Task and Materials}
+Participants answer 36 multiple-choice questions, plus 3 practice questions with a calm robot, in a full-screen browser window next to Reachy. The cover story is that Reachy needs their answers to sort the items in front of it.
+
+\textbf{Questions.} Each question has four options, one of which is a tempting wrong answer (the \emph{lure}). Rushing makes people pick the lure, so speed costs accuracy (Table~\ref{tab:questions}).
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{@{}lcYll@{}}
+\toprule
+\textbf{Type} & \textbf{N} & \textbf{Example} & \textbf{Correct} & \textbf{Lure} \\
+\midrule
+Tricky-rule sorting & 12 & ``Red items go in Box A, unless they are round. Round items go in Box B. Item: a red ball.'' & Box B & Box A \\
+Trick question & 12 & ``In a race, you overtake the person in second place. What place are you in now?'' & Second & First \\
+Logic vs belief & 12 & ``All flowers need water. Roses need water. Which must be true?'' & \parbox[t]{2.6cm}{\raggedright Some things that need water are roses} & \parbox[t]{2cm}{\raggedright Roses are flowers} \\
+\bottomrule
+\end{tabularx}
+\caption{Question types, each with a correct answer and a tempting wrong answer (lure).}
+\label{tab:questions}
+\end{table}
+
+\textbf{No time limit.} No timer is shown, and the instructions say ``Take as long as you need; only correct answers count.'' A hidden 60\,s cap per question moves the quiz on and logs a timeout. This should be rare.
+
+\textbf{Incentive.} Participants are rewarded for accuracy only, never for speed: one point per correct answer, and a small prize for the top scorer, with ties broken at random. If speed were rewarded, everyone would rush in every condition and the robot's effect would be masked.
+
+\section{Procedure}
+Each session takes about 25 minutes.
+\begin{enumerate}
+  \item Welcome and consent. The study is described as ``answering questions to help a robot sort items'', with no mention of impatience.
+  \item Demographics questionnaire.
+  \item Instructions on screen, then 3 practice questions with a calm robot.
+  \item 36 questions (about 9--11 minutes), with the experimenter seated out of view.
+  \item Post-study questionnaire.
+  \item Short interview (3 questions).
+  \item Debrief: explain that the robot's behaviour was scripted and varied on purpose, and show the score. The prize is awarded at the end of data collection.
+\end{enumerate}
+
+\section{Measures}
+The main measures are behavioural and are logged automatically for every answer. Questionnaires and the interview add perception and qualitative data (Table~\ref{tab:measures}).
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{@{}Yll@{}}
+\toprule
+\textbf{Measure} & \textbf{Type} & \textbf{When} \\
+\midrule
+Response time (s, question shown to click) & Behavioural DV & Every question \\
+Correct / wrong & Behavioural DV & Every question \\
+Lure chosen & Behavioural DV & Every question \\
+Timeout (hit 60\,s cap) & Behavioural & Every question \\
+Manipulation check: ``Did Reachy behave differently on some questions? How?'' (open), then ``On some questions Reachy seemed impatient'' (1--7) & Self-report & End \\
+Felt rushed (1--7) & Self-report & End \\
+RoSAS warmth, competence, discomfort & Self-report & End \\
+Trait anxiety (short form) & Subject variable & End \\
+Seen any of the questions before? & Control & End \\
+``What did you notice? Did it affect how you answered? Why?'' & Qualitative & End (interview) \\
+\bottomrule
+\end{tabularx}
+\caption{Measures. Behavioural measures are logged by the software.}
+\label{tab:measures}
+\end{table}
+
+Because conditions are mixed question by question, the robot cannot be rated separately per condition. Perception is therefore measured once at the end and linked to behaviour through the manipulation check.
+
+\section{Analysis Plan}
+\begin{enumerate}
+  \item \textbf{Main test (H1, H2):} compute each participant's median response time, accuracy and lure rate per condition. Run a Friedman test across Calm, Impatient and Busy, followed by Wilcoxon signed-rank tests (Impatient vs Calm, Impatient vs Busy, Busy vs Calm) with Holm correction, reporting effect size $r$.
+  \item \textbf{Per-question models (robustness):}
+  \begin{itemize}
+    \item $\log(\text{RT}) \sim \text{condition} + (1\,|\,\text{participant}) + (1\,|\,\text{question})$
+    \item $\text{correct} \sim \text{condition} + (1\,|\,\text{participant}) + (1\,|\,\text{question})$, logistic
+  \end{itemize}
+  \item \textbf{H3:} the Impatient vs Busy contrast from steps 1 and 2.
+  \item \textbf{H4 and exploratory analyses:} compare participants who noticed the impatience (manipulation check) with those who did not; test the trait anxiety $\times$ condition interaction; test for spillover by adding the previous question's condition to the models.
+  \item \textbf{Qualitative:} thematic grouping of the interview answers, quoted in the report to help explain the numbers.
+\end{enumerate}
+As the brief notes, non-significant results are acceptable with 20 participants. Effect sizes and confidence intervals are reported either way.
+
+\section{Confounds and Controls}
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{@{}YY@{}}
+\toprule
+\textbf{Possible confound} & \textbf{Control} \\
+\midrule
+Some questions harder than others & Each question appears in every condition across participants (lists A/B/C) \\
+Movement itself distracts, regardless of meaning & All conditions move; Busy has the same movement as Impatient, aimed away \\
+Fatigue or practice over the session & Random interleaving spreads both evenly across conditions \\
+Impatience carrying over to the next question & 1\,s neutral reset; previous condition logged and tested \\
+Long runs of one condition & At most 3 in a row \\
+Answer position & Options shuffled per participant \\
+Experimenter influence & Seated out of view; scripted instructions \\
+Known puzzles & ``Seen before?'' question; well-known items replaced after the pilot \\
+Language ability & Native-speaker status recorded \\
+Wanting to finish quickly & Reward depends on accuracy only, never speed \\
+\bottomrule
+\end{tabularx}
+\caption{Possible confounds and how the design controls them.}
+\label{tab:confounds}
+\end{table}
+
+\section{Implementation}
+The study runs from one Python script, \texttt{impatient\_study.py}, plus \texttt{questions.py} (the question bank).
+\begin{itemize}
+  \item \textbf{Quiz:} a small built-in web server serves the quiz at \texttt{http://localhost:8080}. Response times are measured in the browser.
+  \item \textbf{Robot:} a background thread streams head, antenna and base targets to Reachy 50 times per second using the SDK's \texttt{set\_target}, smoothing every value so movements stay fluid. The same code drives the MuJoCo simulator and the real robot.
+  \item \textbf{Counterbalancing:} list assignment and the constrained shuffle are seeded by participant number, so every session can be reproduced.
+  \item \textbf{Data:} \texttt{results/P<number>.csv}, one row per answer, with columns participant, list, trial, practice, qid, qtype, condition, prev\_condition, rt\_s, choice, correct, lure\_chosen, timeout, time.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{@{}lY@{}}
+\toprule
+\textbf{Mode} & \textbf{Command (from the study folder)} \\
+\midrule
+Simulator & \texttt{HRI/start\_sim.sh}, then \texttt{../../venv.nosync/bin/python impatient\_study.py -p 1} \\
+Real robot & \texttt{... impatient\_study.py -p 1 --host reachy-mini.local} \\
+No robot & add \texttt{--no-robot} \\
+One condition only (testing) & add \texttt{--only impatient} (or \texttt{calm}, \texttt{busy}) \\
+Movement demo & \texttt{--demo} \\
+Without Busy & add \texttt{--no-busy} \\
+\bottomrule
+\end{tabularx}
+\caption{Run modes.}
+\end{table}
+
+\section{Status and Open Items}
+The design is decided and the script is built. It has been tested end to end without a robot, but the robot movements have not yet been confirmed in the simulator or on the real robot.
+\begin{itemize}[label=$\square$]
+  \item Confirm the movements in the simulator with \texttt{--demo} and tune their strength
+  \item Test on the real robot over WiFi (USB-C cannot control the Wireless version)
+  \item Group sign-off on the design and question set
+  \item Pilot with 2 people: check that accuracy is around 60--70\% and that the impatience is noticeable but not cartoonish
+  \item Check pilot participants do not already know the remaining trick questions
+  \item Write the consent form, questionnaire and debrief
+  \item Decide the prize
+  \item Recruit about 20 participants beyond Imperial students
+\end{itemize}
+
+\end{document}
