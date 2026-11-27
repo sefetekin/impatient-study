@@ -212,8 +212,8 @@ const box = document.getElementById('box');
 let q = null, shownAt = 0, timer = null;
 
 function intro() {
-  box.innerHTML = `<h1>Help Reachy sort its items</h1>
-   <p>Reachy needs your answers to sort the items in front of it. Each question has
+  box.innerHTML = `<h1>Help Reachy learn how people reason</h1>
+   <p>Reachy is learning how people reason and collects each of your answers. Each question has
    four options. <b>Take as long as you need: only correct answers count.</b>
    You get one point per correct answer, and the highest score wins a prize.</p>
    <p>The first three questions are practice.</p>
@@ -275,7 +275,7 @@ def demo(args, conditions):
     try:
         while True:
             for c in conditions:
-                print(f"demo: {c} (movements start after {CUE_DELAY_S:.0f} s)")
+                print(f"demo: {c} (movements start after {CUE_DELAY_S:g} s)")
                 robot.set(c)
                 time.sleep(8)
                 robot.set("neutral")

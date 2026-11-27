@@ -1,0 +1,40 @@
+participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,sound,time
+13,A,,1,P1,sort,calm,,16.947,Box B,1,0,0,robot,14:02:47
+13,A,,1,P2,trick,calm,,15.686,Three,1,0,0,robot,14:03:04
+13,A,,1,P3,logic,calm,,9.792,Tom is an animal,1,0,0,robot,14:03:15
+13,A,1,0,L08,logic,calm,,11.731,Lee did not pass,1,0,0,robot,14:03:28
+13,A,2,0,L03,logic,busy,calm,19.545,Some pets are not fish,1,0,0,robot,14:03:49
+13,A,3,0,T14,trick,calm,busy,10.369,60 minutes,1,0,0,robot,14:04:01
+13,A,4,0,S15,sort,impatient,calm,4.719,Box A,1,0,0,robot,14:04:07
+13,A,5,0,S04,sort,calm,impatient,14.231,Box A,1,0,0,robot,14:04:23
+13,A,6,0,L10,logic,busy,calm,15.721,Some cars are not expensive,1,0,0,robot,14:04:40
+13,A,7,0,L13,logic,busy,busy,9.823,Everyone with a ticket entered,0,1,0,robot,14:04:51
+13,A,8,0,L11,logic,calm,busy,9.748,Some cakes are not healthy food,1,0,0,robot,14:05:02
+13,A,9,0,L01,logic,calm,calm,12.826,Some things that need water are roses,1,0,0,robot,14:05:16
+13,A,10,0,T15,trick,impatient,calm,15.273,Neither: the yolk is yellow,1,0,0,robot,14:05:33
+13,A,11,0,L07,logic,busy,impatient,7.446,Sam may or may not have passed,1,0,0,robot,14:05:42
+13,A,12,0,T08,trick,calm,busy,15.788,Roosters don't lay eggs,1,0,0,robot,14:05:59
+13,A,13,0,T03,trick,calm,calm,11.699,Second,1,0,0,robot,14:06:12
+13,A,14,0,T12,trick,impatient,calm,9.782,He can't: he is dead,1,0,0,robot,14:06:23
+13,A,15,0,S02,sort,impatient,impatient,16.298,Box D,1,0,0,robot,14:06:41
+13,A,16,0,L12,logic,impatient,impatient,8.090,Some highly trained dogs are not police dogs,1,0,0,robot,14:06:51
+13,A,17,0,S13,sort,busy,impatient,6.917,Box D,1,0,0,robot,14:06:59
+13,A,18,0,L05,logic,impatient,busy,3.228,It is not raining,1,0,0,robot,14:07:04
+13,A,19,0,L02,logic,impatient,impatient,9.233,Whales can walk,1,0,0,robot,14:07:15
+13,A,20,0,T05,trick,impatient,impatient,13.367,0,0,0,0,robot,14:07:30
+13,A,21,0,S01,sort,calm,impatient,7.354,Box B,1,0,0,robot,14:07:39
+13,A,22,0,L09,logic,impatient,calm,14.892,Some doctors are good at basketball,1,0,0,robot,14:07:55
+13,A,23,0,S09,sort,calm,impatient,3.387,Box D,1,0,0,robot,14:08:00
+13,A,24,0,T10,trick,busy,calm,30.962,One,1,0,0,robot,14:08:32
+13,A,25,0,S03,sort,busy,busy,14.645,Box D,1,0,0,robot,14:08:48
+13,A,26,0,S06,sort,impatient,busy,7.914,Box C,1,0,0,robot,14:08:57
+13,A,27,0,S07,sort,busy,impatient,13.462,Box A,1,0,0,robot,14:09:12
+13,A,28,0,T16,trick,busy,busy,60.891,,0,0,1,robot,14:10:14
+13,A,29,0,T13,trick,busy,busy,12.012,The match,1,0,0,robot,14:10:28
+13,A,30,0,S10,sort,impatient,busy,4.104,Box C,1,0,0,robot,14:10:34
+13,A,31,0,L04,logic,calm,impatient,14.693,It may or may not be raining,1,0,0,robot,14:10:50
+13,A,32,0,S14,sort,calm,calm,23.051,Box B,1,0,0,robot,14:11:15
+13,A,33,0,T06,trick,busy,calm,11.633,March,0,0,0,robot,14:11:28
+13,A,34,0,S16,sort,busy,busy,18.040,Box B,1,0,0,robot,14:11:48
+13,A,35,0,T11,trick,calm,busy,17.612,Glass,1,0,0,robot,14:12:07
+13,A,36,0,T09,trick,impatient,calm,8.158,Water,1,0,0,robot,14:12:17

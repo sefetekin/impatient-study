@@ -1,0 +1,40 @@
+participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,sound,time
+12,C,,1,P1,sort,calm,,9.288,Box B,1,0,0,robot,13:47:19
+12,C,,1,P2,trick,calm,,9.878,Three,1,0,0,robot,13:47:30
+12,C,,1,P3,logic,calm,,11.324,Tom is an animal,1,0,0,robot,13:47:43
+12,C,1,0,T15,trick,calm,,5.632,Neither: the yolk is yellow,1,0,0,robot,13:47:50
+12,C,2,0,L04,logic,busy,calm,12.721,It may or may not be raining,1,0,0,robot,13:48:04
+12,C,3,0,L09,logic,calm,busy,7.935,Some doctors are good at basketball,1,0,0,robot,13:48:13
+12,C,4,0,S10,sort,calm,calm,8.304,Box A,0,1,0,robot,13:48:23
+12,C,5,0,S06,sort,calm,calm,8.925,Box C,1,0,0,robot,13:48:33
+12,C,6,0,T06,trick,impatient,calm,18.594,June,0,1,0,robot,13:48:53
+12,C,7,0,S14,sort,busy,impatient,5.989,Box B,1,0,0,robot,13:49:00
+12,C,8,0,T03,trick,busy,busy,16.254,Second,1,0,0,robot,13:49:18
+12,C,9,0,T11,trick,busy,busy,13.288,Glass,1,0,0,robot,13:49:33
+12,C,10,0,L10,logic,impatient,busy,7.538,Some cars are not expensive,1,0,0,robot,13:49:42
+12,C,11,0,L11,logic,busy,impatient,8.517,Some cakes are not healthy food,1,0,0,robot,13:49:52
+12,C,12,0,T09,trick,calm,busy,5.336,Water,1,0,0,robot,13:49:59
+12,C,13,0,L03,logic,impatient,calm,5.564,Some pets are not fish,1,0,0,robot,13:50:06
+12,C,14,0,T14,trick,busy,impatient,9.085,60 minutes,1,0,0,robot,13:50:17
+12,C,15,0,S02,sort,calm,busy,9.436,Box D,1,0,0,robot,13:50:28
+12,C,16,0,L12,logic,calm,calm,9.092,Some highly trained dogs are not police dogs,1,0,0,robot,13:50:39
+12,C,17,0,S07,sort,impatient,calm,10.999,Box A,1,0,0,robot,13:50:51
+12,C,18,0,S04,sort,busy,impatient,9.732,Box A,1,0,0,robot,13:51:02
+12,C,19,0,T16,trick,impatient,busy,7.278,Kangchenjunga,0,0,0,robot,13:51:11
+12,C,20,0,S09,sort,busy,impatient,10.936,Box D,1,0,0,robot,13:51:23
+12,C,21,0,L05,logic,calm,busy,5.323,It is not raining,1,0,0,robot,13:51:30
+12,C,22,0,T13,trick,impatient,calm,6.125,The candle,0,1,0,robot,13:51:38
+12,C,23,0,S13,sort,impatient,impatient,6.075,Box D,1,0,0,robot,13:51:46
+12,C,24,0,S03,sort,impatient,impatient,3.900,Box D,1,0,0,robot,13:51:51
+12,C,25,0,T12,trick,calm,impatient,7.952,He can't: he is dead,1,0,0,robot,13:52:00
+12,C,26,0,L08,logic,busy,calm,6.613,Lee did not pass,1,0,0,robot,13:52:08
+12,C,27,0,S01,sort,busy,busy,10.589,Box B,1,0,0,robot,13:52:20
+12,C,28,0,L07,logic,impatient,busy,4.778,Sam may or may not have passed,1,0,0,robot,13:52:26
+12,C,29,0,T05,trick,calm,impatient,13.477,8,1,0,0,robot,13:52:41
+12,C,30,0,L01,logic,busy,calm,6.193,Roses are flowers,0,1,0,robot,13:52:49
+12,C,31,0,L13,logic,impatient,busy,4.760,Maria has a ticket,1,0,0,robot,13:52:55
+12,C,32,0,T10,trick,impatient,impatient,6.764,One,1,0,0,robot,13:53:03
+12,C,33,0,L02,logic,calm,impatient,9.126,Whales can walk,1,0,0,robot,13:53:14
+12,C,34,0,S16,sort,impatient,calm,3.927,Box B,1,0,0,robot,13:53:19
+12,C,35,0,T08,trick,busy,impatient,60.587,,0,0,1,robot,13:54:21
+12,C,36,0,S15,sort,calm,busy,15.475,Box A,1,0,0,robot,13:54:38

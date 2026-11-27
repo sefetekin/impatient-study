@@ -1,0 +1,40 @@
+participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,sound,time
+4,A,,1,P1,sort,calm,,9.593,Box B,1,0,0,robot,23:32:57
+4,A,,1,P2,trick,calm,,11.195,Three,1,0,0,robot,23:33:09
+4,A,,1,P3,logic,calm,,7.759,Tom is an animal,1,0,0,robot,23:33:18
+4,A,1,0,T14,trick,calm,,12.496,60 minutes,1,0,0,robot,23:33:32
+4,A,2,0,S03,sort,busy,calm,32.063,Box D,1,0,0,robot,23:34:05
+4,A,3,0,L12,logic,impatient,busy,19.996,Some police dogs are not vicious,0,0,0,robot,23:34:26
+4,A,4,0,S16,sort,busy,impatient,13.236,Box B,1,0,0,robot,23:34:40
+4,A,5,0,S06,sort,impatient,busy,13.798,Box C,1,0,0,robot,23:34:55
+4,A,6,0,T13,trick,busy,impatient,25.955,The candle,0,1,0,robot,23:35:22
+4,A,7,0,S15,sort,impatient,busy,13.310,Box A,1,0,0,robot,23:35:36
+4,A,8,0,L10,logic,busy,impatient,6.600,Some cars are not expensive,1,0,0,robot,23:35:44
+4,A,9,0,T16,trick,busy,busy,3.222,Mount Everest,1,0,0,robot,23:35:48
+4,A,10,0,T08,trick,calm,busy,29.505,The steeper side,0,1,0,robot,23:36:19
+4,A,11,0,T12,trick,impatient,calm,28.803,Yes,0,0,0,robot,23:36:48
+4,A,12,0,L11,logic,calm,impatient,9.405,Some cakes are not healthy food,1,0,0,robot,23:36:59
+4,A,13,0,T05,trick,impatient,calm,12.229,8,1,0,0,robot,23:37:12
+4,A,14,0,L07,logic,busy,impatient,10.686,Sam may or may not have passed,1,0,0,robot,23:37:24
+4,A,15,0,L03,logic,busy,busy,22.415,Some pets are not fish,1,0,0,robot,23:37:47
+4,A,16,0,S01,sort,calm,busy,8.851,Box B,1,0,0,robot,23:37:57
+4,A,17,0,T09,trick,impatient,calm,3.495,Water,1,0,0,robot,23:38:02
+4,A,18,0,S10,sort,impatient,impatient,13.533,Box C,1,0,0,robot,23:38:16
+4,A,19,0,L04,logic,calm,impatient,10.377,It may or may not be raining,1,0,0,robot,23:38:28
+4,A,20,0,L13,logic,busy,calm,13.822,Maria has a ticket,1,0,0,robot,23:38:42
+4,A,21,0,S04,sort,calm,busy,13.059,Box A,1,0,0,robot,23:38:56
+4,A,22,0,S02,sort,impatient,calm,19.073,Box D,1,0,0,robot,23:39:17
+4,A,23,0,S13,sort,busy,impatient,8.326,Box D,1,0,0,robot,23:39:26
+4,A,24,0,T10,trick,busy,busy,4.556,One,1,0,0,robot,23:39:31
+4,A,25,0,L01,logic,calm,busy,30.980,Some things that need water are roses,1,0,0,robot,23:40:03
+4,A,26,0,T06,trick,busy,calm,4.246,Emma,1,0,0,robot,23:40:09
+4,A,27,0,S07,sort,busy,busy,6.203,Box A,1,0,0,robot,23:40:16
+4,A,28,0,T03,trick,calm,busy,3.285,Second,1,0,0,robot,23:40:20
+4,A,29,0,T15,trick,impatient,calm,18.673,"""is white""",0,1,0,robot,23:40:40
+4,A,30,0,L05,logic,impatient,impatient,10.987,It is not raining,1,0,0,robot,23:40:52
+4,A,31,0,L08,logic,calm,impatient,8.583,Lee did not pass,1,0,0,robot,23:41:02
+4,A,32,0,S09,sort,calm,calm,16.433,Box D,1,0,0,robot,23:41:19
+4,A,33,0,L09,logic,impatient,calm,9.178,Some doctors are good at basketball,1,0,0,robot,23:41:29
+4,A,34,0,T11,trick,calm,impatient,7.631,Glass,1,0,0,robot,23:41:38
+4,A,35,0,L02,logic,impatient,calm,17.490,Whales can walk,1,0,0,robot,23:41:56
+4,A,36,0,S14,sort,calm,impatient,8.742,Box B,1,0,0,robot,23:42:06

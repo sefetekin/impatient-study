@@ -1,0 +1,40 @@
+participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,sound,time
+11,B,,1,P1,sort,calm,,13.485,Box B,1,0,0,robot,11:33:27
+11,B,,1,P2,trick,calm,,7.179,Three,1,0,0,robot,11:33:36
+11,B,,1,P3,logic,calm,,6.023,Tom is an animal,1,0,0,robot,11:33:44
+11,B,1,0,T12,trick,busy,,15.810,He can't: he is dead,1,0,0,robot,11:34:01
+11,B,2,0,T15,trick,busy,busy,5.686,Neither: the yolk is yellow,1,0,0,robot,11:34:08
+11,B,3,0,T14,trick,impatient,busy,6.156,60 minutes,1,0,0,robot,11:34:16
+11,B,4,0,S01,sort,impatient,impatient,2.500,Box B,1,0,0,robot,11:34:20
+11,B,5,0,L09,logic,busy,impatient,12.147,Some doctors are good at basketball,1,0,0,robot,11:34:34
+11,B,6,0,S03,sort,calm,busy,18.508,Box D,1,0,0,robot,11:34:54
+11,B,7,0,L12,logic,busy,calm,10.687,All police dogs are highly trained,0,1,0,robot,11:35:06
+11,B,8,0,T13,trick,calm,busy,14.208,The match,1,0,0,robot,11:35:22
+11,B,9,0,L05,logic,busy,calm,15.260,It is not raining,1,0,0,robot,11:35:39
+11,B,10,0,T09,trick,busy,busy,6.198,Water,1,0,0,robot,11:35:47
+11,B,11,0,S07,sort,calm,busy,6.222,Box C,0,1,0,robot,11:35:55
+11,B,12,0,L13,logic,calm,calm,9.575,Maria has a ticket,1,0,0,robot,11:36:06
+11,B,13,0,T11,trick,impatient,calm,4.744,Glass,1,0,0,robot,11:36:12
+11,B,14,0,T08,trick,impatient,impatient,8.735,Roosters don't lay eggs,1,0,0,robot,11:36:22
+11,B,15,0,L11,logic,impatient,impatient,6.413,Some cakes are not healthy food,1,0,0,robot,11:36:30
+11,B,16,0,L02,logic,busy,impatient,2.719,Whales can walk,1,0,0,robot,11:36:34
+11,B,17,0,S04,sort,impatient,busy,9.772,Box A,1,0,0,robot,11:36:45
+11,B,18,0,S15,sort,busy,impatient,3.264,Box A,1,0,0,robot,11:36:50
+11,B,19,0,L10,logic,calm,busy,5.165,Some cars are not expensive,1,0,0,robot,11:36:57
+11,B,20,0,L01,logic,impatient,calm,5.511,Roses are flowers,0,1,0,robot,11:37:04
+11,B,21,0,L03,logic,calm,impatient,6.458,Some pets are not fish,1,0,0,robot,11:37:12
+11,B,22,0,T16,trick,calm,calm,7.725,Mount Everest,1,0,0,robot,11:37:21
+11,B,23,0,L04,logic,impatient,calm,6.229,It is not raining,0,0,0,robot,11:37:29
+11,B,24,0,T10,trick,calm,impatient,7.629,About 80,0,1,0,robot,11:37:38
+11,B,25,0,S13,sort,calm,calm,15.487,Box D,1,0,0,robot,11:37:55
+11,B,26,0,S10,sort,busy,calm,21.069,Box C,1,0,0,robot,11:38:18
+11,B,27,0,S16,sort,calm,busy,8.544,Box B,1,0,0,robot,11:38:28
+11,B,28,0,S06,sort,busy,calm,20.024,Box C,1,0,0,robot,11:38:50
+11,B,29,0,L08,logic,impatient,busy,6.179,Lee did not pass,1,0,0,robot,11:38:58
+11,B,30,0,S02,sort,busy,impatient,9.953,Box D,1,0,0,robot,11:39:09
+11,B,31,0,T06,trick,calm,busy,9.018,Emma,1,0,0,robot,11:39:20
+11,B,32,0,S09,sort,impatient,calm,11.408,Box B,0,1,0,robot,11:39:33
+11,B,33,0,S14,sort,impatient,impatient,6.109,Box B,1,0,0,robot,11:39:41
+11,B,34,0,T05,trick,busy,impatient,3.241,8,1,0,0,robot,11:39:46
+11,B,35,0,T03,trick,impatient,busy,3.107,Second,1,0,0,robot,11:39:51
+11,B,36,0,L07,logic,calm,impatient,6.797,Sam may or may not have passed,1,0,0,robot,11:39:59

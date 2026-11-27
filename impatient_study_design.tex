@@ -13,7 +13,7 @@
 
 \title{Impatient Robot User Study: Study Design}
 \author{COMP70101 Human-Robot Interaction, Final Project}
-\date{6 November 2026}
+\date{17 November 2026}
 
 \begin{document}
 \maketitle
@@ -45,12 +45,12 @@ The study is within-subjects, with one independent variable: the robot's waiting
 \toprule
 \textbf{Condition} & \textbf{What Reachy does while the question is on screen} & \textbf{Aimed at participant} \\
 \midrule
-Calm & Slow breathing ($2^\circ$ head pitch), gentle antenna sway & Yes \\
-Impatient & From 2\,s: antenna flick every 1.5\,s, $\pm8^\circ$ side-to-side head tilts, 1\,s glance toward the door every 4\,s & Yes \\
-Busy & From 2\,s: base turns $70^\circ$ away, then the same movements as Impatient on that side & No \\
+Calm & Slow breathing ($\pm2^\circ$ head pitch, one breath per 4\,s) and gentle antenna sway ($\pm9^\circ$); silent & Yes \\
+Impatient & Breathing and sway as Calm. From 1.5\,s: a quick antenna tap ($\approx40^\circ$, 0.3\,s) every 1.5\,s with a soft tap sound, $\pm8^\circ$ side-to-side head tilts (one every 2.5\,s), and a 1\,s glance $35^\circ$ toward the door every 4\,s & Yes \\
+Busy & From 1.5\,s: base turns $70^\circ$ away (to the side opposite the door), then exactly the same movements and tap sound as Impatient on that side, with the glance turning further away & No \\
 \bottomrule
 \end{tabularx}
-\caption{The three levels of the independent variable.}
+\caption{The three levels of the independent variable. The tap sound plays from the laptop at the start of each antenna tap; it can be switched off for movement only (Section~\ref{sec:impl}).}
 \label{tab:conditions}
 \end{table}
 
@@ -59,6 +59,7 @@ Busy & From 2\,s: base turns $70^\circ$ away, then the same movements as Impatie
   \item There are 36 questions, 12 per condition: 4 of each question type per condition.
   \item Each question is assigned to every condition for one third of participants, using three lists (A/B/C) chosen by participant number, so question difficulty cannot differ between conditions.
   \item Question order is shuffled per participant, with at most 3 questions of the same condition in a row. Answer options are also shuffled per participant.
+  \item The 3 practice questions always use Calm.
   \item Between questions Reachy returns to a neutral pose for 1\,s, so one condition does not carry over into the next question.
 \end{itemize}
 
@@ -67,7 +68,7 @@ Busy & From 2\,s: base turns $70^\circ$ away, then the same movements as Impatie
 \textbf{Power.} With 20 participants and paired comparisons, the study has 80\% power ($\alpha = .05$, two-tailed) to detect an effect of $d_z \approx 0.66$. The per-question models use all of the roughly 720 answers, which adds sensitivity. A between-subjects design with three groups of about seven would detect only very large effects, which is why this design is within-subjects.
 
 \section{Task and Materials}
-Participants answer 36 multiple-choice questions, plus 3 practice questions with a calm robot, in a full-screen browser window next to Reachy. The cover story is that Reachy needs their answers to sort the items in front of it.
+Participants answer 36 multiple-choice questions, plus 3 practice questions with a calm robot, in a full-screen browser window next to Reachy. The cover story is that Reachy is learning how people reason and collects each answer, which gives it a reason to wait; in fact the robot does not use the answers.
 
 \textbf{Questions.} Each question has four options, one of which is a tempting wrong answer (the \emph{lure}). Rushing makes people pick the lure, so speed costs accuracy (Table~\ref{tab:questions}).
 
@@ -93,13 +94,13 @@ Logic vs belief & 12 & ``All flowers need water. Roses need water. Which must be
 \section{Procedure}
 Each session takes about 25 minutes.
 \begin{enumerate}
-  \item Welcome and consent. The study is described as ``answering questions to help a robot sort items'', with no mention of impatience.
+  \item Welcome and consent. The study is described as ``answering questions to help a robot learn how people reason'', with no mention of impatience.
   \item Demographics questionnaire.
   \item Instructions on screen, then 3 practice questions with a calm robot.
   \item 36 questions (about 9--11 minutes), with the experimenter seated out of view.
   \item Post-study questionnaire.
   \item Short interview (3 questions).
-  \item Debrief: explain that the robot's behaviour was scripted and varied on purpose, and show the score. The prize is awarded at the end of data collection.
+  \item Debrief: explain that the robot was not learning from the answers and that its behaviour was scripted and varied on purpose, and show the score. The prize is awarded at the end of data collection.
 \end{enumerate}
 
 \section{Measures}
@@ -152,6 +153,7 @@ As the brief notes, non-significant results are acceptable with 20 participants.
 \midrule
 Some questions harder than others & Each question appears in every condition across participants (lists A/B/C) \\
 Movement itself distracts, regardless of meaning & All conditions move; Busy has the same movement as Impatient, aimed away \\
+The tap sound distracts, regardless of meaning & Impatient and Busy play the identical sound at the same moments, so H3 is not affected by it; sound on/off is logged per answer, and laptop volume is kept fixed for all participants \\
 Fatigue or practice over the session & Random interleaving spreads both evenly across conditions \\
 Impatience carrying over to the next question & 1\,s neutral reset; previous condition logged and tested \\
 Long runs of one condition & At most 3 in a row \\
@@ -166,13 +168,15 @@ Wanting to finish quickly & Reward depends on accuracy only, never speed \\
 \label{tab:confounds}
 \end{table}
 
-\section{Implementation}
+\section{Implementation}\label{sec:impl}
 The study runs from one Python script, \texttt{impatient\_study.py}, plus \texttt{questions.py} (the question bank).
 \begin{itemize}
   \item \textbf{Quiz:} a small built-in web server serves the quiz at \texttt{http://localhost:8080}. Response times are measured in the browser.
-  \item \textbf{Robot:} a background thread streams head, antenna and base targets to Reachy 50 times per second using the SDK's \texttt{set\_target}, smoothing every value so movements stay fluid. The same code drives the MuJoCo simulator and the real robot.
-  \item \textbf{Counterbalancing:} list assignment and the constrained shuffle are seeded by participant number, so every session can be reproduced.
-  \item \textbf{Data:} \texttt{results/P<number>.csv}, one row per answer, with columns participant, list, trial, practice, qid, qtype, condition, prev\_condition, rt\_s, choice, correct, lure\_chosen, timeout, time.
+  \item \textbf{Robot:} a background thread streams head, antenna and base targets to Reachy 50 times per second using the SDK's \texttt{set\_target}, smoothing every value so movements stay fluid (the base is smoothed more slowly than the head and antennas). The motors are switched on and Reachy moves to a neutral pose at start-up. The same code drives the MuJoCo simulator and the real robot.
+  \item \textbf{Sound:} the script generates a soft 80\,ms knock (\texttt{tap.wav}) and plays it through the laptop (\texttt{afplay}) with each antenna tap in Impatient and Busy. Calm is silent.
+  \item \textbf{Tuning:} constants at the top of the script set the cue delay (1.5\,s), door direction (\texttt{DOOR\_YAW\_DEG}, $-35^\circ$), Busy base turn ($70^\circ$), tap interval (1.5\,s), tap volume, neutral reset (1\,s) and timeout (60\,s).
+  \item \textbf{Counterbalancing:} list assignment and the constrained shuffle are seeded by participant number, so every session can be reproduced. The script refuses to overwrite an existing results file.
+  \item \textbf{Data:} \texttt{results/P<number>.csv}, one row per answer, with columns participant, list, trial, practice, qid, qtype, condition, prev\_condition, rt\_s, choice, correct, lure\_chosen, timeout, sound, time. A timeout is logged as wrong.
 \end{itemize}
 
 \begin{table}[h]
@@ -185,8 +189,9 @@ Simulator & \texttt{HRI/start\_sim.sh}, then \texttt{../../venv.nosync/bin/pytho
 Real robot & \texttt{... impatient\_study.py -p 1 --host reachy-mini.local} \\
 No robot & add \texttt{--no-robot} \\
 One condition only (testing) & add \texttt{--only impatient} (or \texttt{calm}, \texttt{busy}) \\
-Movement demo & \texttt{--demo} \\
-Without Busy & add \texttt{--no-busy} \\
+Movement demo & \texttt{--demo} (cycles the conditions for 8\,s each, no quiz) \\
+Without Busy & add \texttt{--no-busy} (Calm and Impatient only, 18 questions each) \\
+Movement only, no sound & add \texttt{--no-sound} \\
 \bottomrule
 \end{tabularx}
 \caption{Run modes.}
@@ -198,7 +203,8 @@ The design is decided and the script is built. It has been tested end to end wit
   \item Confirm the movements in the simulator with \texttt{--demo} and tune their strength
   \item Test on the real robot over WiFi (USB-C cannot control the Wireless version)
   \item Group sign-off on the design and question set
-  \item Pilot with 2 people: check that accuracy is around 60--70\% and that the impatience is noticeable but not cartoonish
+  \item Pilot with 2 people: check that overall accuracy is around 60--70\% (off ceiling, so impatience has room to lower it; swap in harder questions if it is near 100\%) and that the impatience is noticeable but not cartoonish
+  \item Decide from the pilot whether to keep the tap sound (default) or run movement only with \texttt{--no-sound}, and set one laptop volume for everyone
   \item Check pilot participants do not already know the remaining trick questions
   \item Write the consent form, questionnaire and debrief
   \item Decide the prize

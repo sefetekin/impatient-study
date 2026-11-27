@@ -1,5 +1,0 @@
-participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,time
-97,A,,1,P1,sort,impatient,,2.418,Box D,0,0,0,12:13:51
-97,A,,1,P2,trick,impatient,,26.580,Three,1,0,0,12:14:18
-97,A,,1,P3,logic,impatient,,1.430,Tom is a dog,0,0,0,12:14:21
-97,A,1,0,S15,sort,impatient,,19.329,Box B,0,0,0,12:14:41

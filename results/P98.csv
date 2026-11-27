@@ -1,5 +1,0 @@
-participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,time
-98,A,,1,P1,sort,impatient,,2.113,Box D,0,0,0,12:10:21
-98,A,,1,P2,trick,impatient,,26.499,Three,1,0,0,12:10:49
-98,A,,1,P3,logic,impatient,,1.170,All animals are cats,0,1,0,12:10:51
-98,A,1,0,S12,sort,impatient,,60.002,,0,0,1,12:11:52

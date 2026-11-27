@@ -1,4 +1,0 @@
-participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,sound,time
-32,B,,1,P1,sort,calm,,0.928,Box D,0,0,0,1,12:38:37
-32,B,,1,P2,trick,calm,,0.470,Three,1,0,0,1,12:38:39
-32,B,,1,P3,logic,calm,,0.336,Tom is a dog,0,0,0,1,12:38:40

@@ -63,7 +63,7 @@ choice, correct, lure_chosen, timeout, sound, time`
 
 ## Tuning
 
-These are constants at the top of `impatient_study.py`: `CUE_DELAY_S` (2 s),
+These are constants at the top of `impatient_study.py`: `CUE_DELAY_S` (1.5 s),
 `DOOR_YAW_DEG` (which side the door is: flip the sign if the door is on the robot's
 left), `BUSY_BODY_DEG` (how far the base turns away), `TIMEOUT_S` (60 s).
 The movements themselves are in `Behaviour.target()`.

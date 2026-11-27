@@ -1,0 +1,40 @@
+participant,list,trial,practice,qid,qtype,condition,prev_condition,rt_s,choice,correct,lure_chosen,timeout,sound,time
+14,B,,1,P1,sort,calm,,11.995,Box B,1,0,0,robot,10:25:54
+14,B,,1,P2,trick,calm,,23.039,Three,1,0,0,robot,10:26:19
+14,B,,1,P3,logic,calm,,11.052,Tom is an animal,1,0,0,robot,10:26:32
+14,B,1,0,T14,trick,impatient,,16.336,90 minutes,0,1,0,robot,10:26:50
+14,B,2,0,L12,logic,busy,impatient,19.652,Some highly trained dogs are not police dogs,1,0,0,robot,10:27:11
+14,B,3,0,S09,sort,impatient,busy,12.382,Box D,1,0,0,robot,10:27:25
+14,B,4,0,L09,logic,busy,impatient,17.889,Some doctors are good at basketball,1,0,0,robot,10:27:44
+14,B,5,0,T09,trick,busy,busy,11.118,Water,1,0,0,robot,10:27:57
+14,B,6,0,S16,sort,calm,busy,29.987,Box B,1,0,0,robot,10:28:28
+14,B,7,0,T13,trick,calm,calm,8.368,The match,1,0,0,robot,10:28:38
+14,B,8,0,S14,sort,impatient,calm,15.163,Box B,1,0,0,robot,10:28:55
+14,B,9,0,L02,logic,busy,impatient,18.262,Whales can walk,1,0,0,robot,10:29:15
+14,B,10,0,S03,sort,calm,busy,20.480,Box D,1,0,0,robot,10:29:37
+14,B,11,0,T10,trick,calm,calm,13.187,One,1,0,0,robot,10:29:52
+14,B,12,0,T08,trick,impatient,calm,5.437,The steeper side,0,1,0,robot,10:29:59
+14,B,13,0,L05,logic,busy,impatient,14.927,It is not raining,1,0,0,robot,10:30:15
+14,B,14,0,S06,sort,busy,busy,13.613,Box C,1,0,0,robot,10:30:30
+14,B,15,0,L01,logic,impatient,busy,22.556,Some things that need water are roses,1,0,0,robot,10:30:54
+14,B,16,0,S02,sort,busy,impatient,10.589,Box D,1,0,0,robot,10:31:06
+14,B,17,0,T12,trick,busy,busy,20.666,Only in some countries,0,1,0,robot,10:31:28
+14,B,18,0,L04,logic,impatient,busy,12.279,It may or may not be raining,1,0,0,robot,10:31:42
+14,B,19,0,L11,logic,impatient,impatient,9.181,Some cakes are not healthy food,1,0,0,robot,10:31:53
+14,B,20,0,T05,trick,busy,impatient,13.181,8,1,0,0,robot,10:32:08
+14,B,21,0,L08,logic,impatient,busy,20.497,Lee did not pass,1,0,0,robot,10:32:30
+14,B,22,0,T03,trick,impatient,impatient,19.773,First,0,1,0,robot,10:32:51
+14,B,23,0,T16,trick,calm,impatient,11.573,Mount Everest,1,0,0,robot,10:33:04
+14,B,24,0,T06,trick,calm,calm,11.565,Emma,1,0,0,robot,10:33:17
+14,B,25,0,T15,trick,busy,calm,36.862,Neither: the yolk is yellow,1,0,0,robot,10:33:55
+14,B,26,0,S04,sort,impatient,busy,20.679,Box C,0,1,0,robot,10:34:17
+14,B,27,0,T11,trick,impatient,impatient,28.253,Glass,1,0,0,robot,10:34:47
+14,B,28,0,S13,sort,calm,impatient,8.019,Box D,1,0,0,robot,10:34:57
+14,B,29,0,S07,sort,calm,calm,13.917,Box A,1,0,0,robot,10:35:12
+14,B,30,0,S10,sort,busy,calm,40.597,Box C,1,0,0,robot,10:35:54
+14,B,31,0,L10,logic,calm,busy,14.484,Some cars are not expensive,1,0,0,robot,10:36:10
+14,B,32,0,L03,logic,calm,calm,12.086,Some pets are not fish,1,0,0,robot,10:36:24
+14,B,33,0,L07,logic,calm,calm,16.949,Sam may or may not have passed,1,0,0,robot,10:36:42
+14,B,34,0,S15,sort,busy,calm,11.732,Box C,0,1,0,robot,10:36:55
+14,B,35,0,S01,sort,impatient,busy,38.475,Box B,1,0,0,robot,10:37:35
+14,B,36,0,L13,logic,calm,impatient,20.773,Maria has a ticket,1,0,0,robot,10:37:57
